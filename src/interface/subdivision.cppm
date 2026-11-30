@@ -9,7 +9,11 @@ module;
 #include "definitions.hpp"
 #include <cassert>
 
+#endif
+
 export module pragma.scenekit:subdivision;
+
+#ifdef RT_ENABLE_SUBDIVISION
 
 export import pragma.math;
 
